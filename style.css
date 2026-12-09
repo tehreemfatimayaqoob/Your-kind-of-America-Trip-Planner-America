@@ -1,0 +1,949 @@
+/* 1. GLOBAL CSS*/
+@import url("https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:ital,wght@0,400;0,500;0,600,0,700;1,400&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background-color: rgb(4, 15, 36);
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+a {
+  color: white;
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+/*2. NAVBAR */
+.tapwrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #3153db;
+  padding: 15px;
+  margin: 30px;
+  letter-spacing: -0.5px;
+  min-height: 70px;
+  border-radius: 12px;
+  gap: 15px;
+}
+#trip {
+  font-size: 30px;
+  margin-right: 200px;
+}
+#trip1 {
+  margin-right: 30px;
+  font-size: 18px;
+}
+#trip5 {
+  margin-right: 30px;
+  border: 1px solid #6684fc;
+  font-size: 22px;
+  border-radius: 12px;
+  margin-left: 20px;
+  background-color: #3153db;
+  color: white;
+  padding: 10px;
+}
+/*3. PILL */
+.pill {
+  color: #aebfe3;
+  border: 1px solid #304976;
+  border-radius: 40px;
+  margin-top: 40px;
+  padding: 6px 12px;
+  background-color: black;
+  width: fit-content;
+  max-width: 90%;
+  font-size: 13px;
+  margin-left: 30px;
+}
+.pi {
+  margin-left: 10px;
+}
+/*4. MAIN HERO SECTION */
+.main1 {
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+#size{
+    font-size: 15px;
+}
+div > h1 {
+  font-size: 75px;
+  line-height: 1.04;
+  margin-left: 35px;
+  margin-top: 35px;
+}
+#half {
+  color: #7394ff;
+}
+p {
+  font-size: 19px;
+  color: #b6c4de;
+  margin-left: 35px;
+  max-width: 440px;
+  margin-top: 20px;
+}
+/* 5. BUTTONS */
+.button {
+  margin-top: 42px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.button > a {
+  padding: 15px;
+  border: 1px solid #304976;
+  margin: 10px;
+  font-size: 18px;
+  border-radius: 12px;
+}
+#buttonprimary {
+  background-color: #3153db;
+}
+#buttonsecondary:hover {
+  background-color: #0b1c38;
+}
+/*6. ART CAPTION*/
+.art-caption {
+  border: 1px solid #466699;
+  padding: 12px 18px;
+  background-color: #0a1c39ed;
+  border-radius: 9px;
+  margin-left: 520px;
+  position: absolute;
+  margin-top: -10px;
+  font-size: 14px;
+}
+.art-caption small {
+  display: block;
+  color: #91a7ce;
+  font-size: 9px;
+  letter-spacing: 1.4px;
+  margin-bottom: 2px;
+}
+/*7. IMAGE*/
+img {
+  margin-right: 50px;
+  height: 397px;
+  object-fit: cover;
+}
+#scrip {
+  margin-top: 70px;
+}
+/*8. WRAP SECTION*/
+.wrap {
+  color: #b3c2dc;
+  font-size: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30px;
+  padding: 10px;
+  border-top: 1px solid #1b2e51;
+  border-bottom: 1px solid #1b2e51;
+  line-height: 2rem;
+  gap: 15px;
+}
+.wrap > small {
+  display: block;
+  font-size: 13px;
+  letter-spacing: 1.4px;
+  margin-bottom: 8px;
+  color: #7c91b6;
+}
+/*9. THIRD SECTION*/
+.eyebrow {
+  text-transform: uppercase;
+  color: #92aaff;
+  font-weight: bold;
+  margin-top: 50px;
+  margin-left: 45px;
+  margin-bottom: 25px;
+  font-size: 12px;
+}
+#chap {
+  color: white;
+  font-size: 42px;
+  margin-right: 360px;
+}
+.city {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 13px;
+}
+#divp {
+  margin-top: 60px;
+  color: #a8b9d6;
+  font-size: 13px;
+}
+/* 10. FILTER BUTTONS*/
+.control {
+  display: flex;
+  margin: 25px;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.filter {
+  font-size: 11px;
+  background: #0b1b37;
+  border: 1px solid #314977;
+  border-radius: 30px;
+  padding: 7px 16px;
+  color: #a8bde3;
+  margin-left: 20px;
+  cursor: pointer;
+}
+.filter:hover {
+  border: 1px solid #86ead3;
+  background-color: #365de6;
+}
+.search {
+  margin-left: auto;
+  background: #0c1e3e;
+  color: #fff;
+  border: 1px solid #35518b;
+  border-radius: 7px;
+  padding: 11px 35px;
+  max-width: 100%;
+  margin-right: 80px;
+}
+
+.search:hover {
+  border: 2px solid #86ead3;
+}
+/* 11. DESTINATION CARDS */
+.num {
+  color: #a2bbff;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.num > span {
+  padding: 10px;
+  margin-top: 12px;
+  font-size: 11px;
+}
+.five {
+  border: 2px solid #34558a;
+  border-radius: 30px;
+  padding: 25px;
+  background: #0b1d3c;
+}
+#sizes{
+    font-size: 14px;
+}
+.five:hover {
+  border: 2px solid #86ead3;
+}
+.destination-photo {
+  width: 90%;
+  height: 250px;
+  object-fit: cover;
+  border: 1px solid #34558a;
+  border-radius: 8px;
+  margin: 18px;
+}
+.new > h3 {
+  color: white;
+  font-size: 25px;
+  letter-spacing: -0.7px;
+  margin-left: 20px;
+}
+.new > p {
+  font-size: 13px;
+  margin-left: 20px;
+}
+.link {
+  color: #a2bbff;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.link > span {
+  padding: 15px;
+  margin-top: 12px;
+  margin-left: 10px;
+}
+/* GRID */
+.boxs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 20px;
+}
+/*12. STAY SECTION*/
+.stay {
+  margin-top: 100px;
+}
+.stay > span {
+  color: #a2bbff;
+  margin-left: 60px;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+.think {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.think > h2 {
+  color: white;
+  margin-right: 290px;
+  font-size: 40px;
+  margin-top: 18px;
+}
+.think > p {
+  font-size: 15px;
+}
+.stay1 {
+  border: 2px solid #1f3c78;
+  background: #0c1e3f;
+  min-height: 240px;
+  width: 100%;
+  border-radius: 20px;
+  margin-top: 40px;
+}
+.stay-grip > span {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #1f3c78;
+  color: #b7caff;
+  font-size: 22px;
+  margin: 22px;
+}
+.stay-grip > h3 {
+  color: white;
+  font-size: 25px;
+  margin-left: 20px;
+}
+.stay-grip > p {
+  font-size: 16px;
+  margin: 18px;
+}
+.stay2 {
+  color: #b7caff;
+  margin: 25px;
+}
+.stay-grips {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 30px;
+}
+/* 13. FORM SECTION */
+.from {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  border: 2px solid #1f3c78;
+  border-radius: 20px;
+  margin: 100px;
+  min-height: 390px;
+  padding: 25px;
+  background: #0f244c;
+}
+.from-first {
+  color: #92aaff;
+  margin-top: 60px;
+  margin-left: 40px;
+  font-size: 15px;
+  letter-spacing: 2px;
+}
+.from-first > span{
+    font-size: 12px;
+    margin-top: 10px;
+}
+.from-first > h3 {
+  margin-top: 9px;
+  font-size: 38px;
+  color: #ffffff;
+}
+.from-first > p {
+  font-size: 12px;
+  color: #b1c3e1;
+  margin-left: 5px;
+}
+#eyebrowpara {
+  font-size: 12px;
+}
+.trip-from {
+  margin-top: 40px;
+  width: 50%;
+}
+#mood,
+#pace {
+  display: block;
+  padding: 15px;
+  width: 100%;
+  margin-right:50px;
+  background: #0c1e3e;
+  color: #ffffff;
+  border: 1px solid #35518b;
+  border-radius: 7px;
+}
+#mood:hover,
+#pace:hover {
+  border: 2px solid #86ead3;
+}
+.button-primary {
+  padding: 19px;
+  width: 100%;
+  margin-top: 22px;
+  background: #3153db;
+  color: #ffffff;
+  border: 1px solid #35518b;
+  border-radius: 7px;
+  cursor: pointer;
+}
+.button-primary:hover {
+  border: 2px solid #86ead3;
+}
+.pace {
+  margin-left: -15px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #b8c9e6;
+  display: block;
+  margin-bottom: 10px;
+  padding: 15px;
+}
+/*14. LITERATURE SECTION*/
+.eyebows {
+  margin-left: 40px;
+}
+.eyebows > h2 {
+  color: white;
+  margin-bottom: 30px;
+  margin-left: 40px;
+  font-size: 45px;
+  margin-top: 20px;
+}
+.stays {
+  margin-left: 30px;
+}
+.stays > h3 {
+  color: white;
+  margin-left: 40px;
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+#stay1 {
+  font-size: 13px;
+  color: #a8b9d6;
+}
+.paces {
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2.4px;
+  color: #92aaff;
+  margin: 40px;
+}
+.box1 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.lines {
+  margin: 18px;
+  border: 1px solid #2a477a;
+}
+/*15. CITY SECTION*/
+.city1 {
+  letter-spacing: -1.2px;
+  display: flex;
+  margin-left: 45px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+#chap1 {
+  color: #ffffff;
+  font-size: 35px;
+  margin-right: auto;
+}
+#divp1 {
+  color: #a8b9d6;
+  margin-top: 10px;
+  font-size: 14px;
+  letter-spacing: 1.3px;
+}
+#Book {
+  margin-top: 100px;
+  margin-bottom: 30px;
+}
+/* 16. PLANNER*/
+.planner {
+  border: 1px solid #1f3c78;
+  color: #ffffff;
+  min-height: 150px;
+  margin: 140px;
+  padding: 10px;
+  background: #0f244c;
+}
+.planner > h1 {
+  font-size: 50px;
+  margin-left: 80px;
+}
+.planner:hover {
+  border: 2px solid #86ead3;
+}
+/* 17. FOOTER */
+footer {
+  padding: 30px 0;
+  border-top: 1px solid #1a2b48;
+  font-size: 11px;
+  color: #8299bd;
+  font-size: 12px;
+}
+.footer1 {
+  display: flex;
+  justify-content: center;
+  justify-items: center;
+  gap: 90px;
+}
+.footer-link {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.footer-link > a {
+  color: #8299bd;
+}
+.footer-link > :hover {
+  color: #ffffff;
+}
+/*18. LAPTOP RESPONSIVE
+   992px - 1199px*/
+@media screen and (max-width: 1199px) {
+  .tapwrap {
+    margin: 20px;
+  }
+  #trip {
+    font-size: 26px;
+  }
+  #trip1 {
+    font-size: 15px;
+    margin-right: 10px;
+  }
+  #trip5 {
+    font-size: 16px;
+    margin-left: 10px;
+  }
+  div > h1 {
+    font-size: 60px;
+  }
+  .boxs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .stay-grips,
+  .box1 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .from {
+    margin: 50px;
+  }
+  .planner {
+    margin: 70px;
+  }
+  .think > h2 {
+    margin-right: 100px;
+  }
+  .art-caption {
+    margin-left: 350px;
+  }
+}
+/*19. TABLET RESPONSIVE
+   768px - 991px */
+@media screen and (max-width: 991px) {
+  .tapwrap {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 15px;
+    height: auto;
+  }
+  #trip {
+    width: 100%;
+    text-align: center;
+    margin: 0;
+  }
+  #trip1 {
+    margin: 5px;
+  }
+  #trip5 {
+    margin: 5px;
+  }
+  .main1 {
+    flex-direction: column;
+    text-align: center;
+  }
+  div > h1 {
+    font-size: 55px;
+    margin: 30px 15px;
+  }
+  p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  img {
+    width: 85%;
+    height: auto;
+    margin: 25px auto;
+  }
+  .art-caption {
+    position: relative;
+    margin: 10px auto;
+    width: fit-content;
+  }
+  .wrap {
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+  .city {
+    flex-direction: column;
+    text-align: center;
+  }
+  #chap {
+    font-size: 38px;
+    margin: 0;
+  }
+  #divp {
+    margin: 15px;
+  }
+  .control {
+    justify-content: center;
+  }
+  .search {
+    width: 100%;
+    margin: 10px;
+  }
+  .think {
+    flex-direction: column;
+    text-align: center;
+  }
+  .think > h2 {
+    margin: 15px;
+    font-size: 35px;
+  }
+  .stay-grips {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 15px;
+  }
+  .from {
+    flex-direction: column;
+    height: auto;
+    margin: 35px;
+  }
+  .from-first {
+    margin: 20px;
+  }
+  .trip-from {
+    width: 100%;
+  }
+  .box1 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .planner {
+    margin: 50px 25px;
+  }
+  .planner > h1 {
+    font-size: 35px;
+    margin: 15px;
+  }
+  .footer1 {
+    gap: 35px;
+  }
+}
+/* 20. MOBILE RESPONSIVE
+   481px - 767px*/
+@media screen and (max-width: 767px) {
+  .tapwrap {
+    padding: 15px 8px;
+    margin: 10px;
+    gap: 10px;
+  }
+  #trip {
+    font-size: 25px;
+  }
+  #trip1 {
+    font-size: 13px;
+  }
+  #trip5 {
+    font-size: 13px;
+    padding: 8px;
+  }
+  .pill {
+    margin: 25px auto;
+    width: fit-content;
+  }
+  div > h1 {
+    font-size: 42px;
+    margin: 25px 12px;
+    line-height: 1.15;
+  }
+  p {
+    font-size: 16px;
+    margin: 15px;
+  }
+  .button {
+    justify-content: center;
+    gap: 8px;
+  }
+  .button > a {
+    margin: 5px;
+    padding: 12px;
+    font-size: 14px;
+  }
+  img {
+    width: 90%;
+    height: auto;
+    margin: 20px auto;
+  }
+  #scrip {
+    margin-top: 35px;
+  }
+  .wrap {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 15px;
+  }
+  .eyebrow {
+    margin: 35px 15px 20px;
+  }
+  #chap {
+    font-size: 32px;
+    margin: 10px;
+  }
+  #divp {
+    font-size: 15px;
+    margin: 15px;
+  }
+  .control {
+    margin: 15px;
+    gap: 10px;
+  }
+  .filter {
+    margin: 0;
+    padding: 8px 12px;
+  }
+  .search {
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+  }
+  .boxs {
+    grid-template-columns: 1fr;
+    margin: 15px;
+  }
+  .five {
+    padding: 15px;
+  }
+  .destination-photo {
+    width: 100%;
+    height: 220px;
+    margin: 10px 0;
+  }
+  .new > h3 {
+    font-size: 23px;
+    margin-left: 5px;
+  }
+  .new > p {
+    font-size: 15px;
+    margin-left: 5px;
+  }
+  .stay {
+    margin-top: 50px;
+  }
+  .stay > span {
+    margin-left: 20px;
+  }
+  .think > h2 {
+    font-size: 30px;
+  }
+  .stay-grips {
+    grid-template-columns: 1fr;
+    margin: 15px;
+  }
+  .stay1 {
+    min-height: 220px;
+  }
+  .from {
+    margin: 20px 12px;
+    padding: 15px;
+  }
+  .from-first {
+    margin: 15px 5px;
+  }
+  .from-first > h3 {
+    font-size: 29px;
+  }
+  .trip-from {
+    margin-top: 15px;
+  }
+  #mood,
+  #pace,
+  .button-primary {
+    width: 100%;
+    margin: 10px 0;
+    padding: 14px;
+  }
+  .pace {
+    margin: 5px 0;
+    padding: 10px 0;
+  }
+  .eyebows {
+    margin: 15px;
+  }
+  .eyebows > h2 {
+    font-size: 32px;
+    margin: 15px 0;
+  }
+  .stays {
+    margin: 10px;
+  }
+  .paces {
+    margin: 20px;
+  }
+  .box1 {
+    grid-template-columns: 1fr;
+  }
+  .city1 {
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 15px;
+  }
+  #chap1 {
+    font-size: 30px;
+  }
+  #divp1 {
+    font-size: 14px;
+  }
+  #Book {
+    margin-top: 40px;
+  }
+  .planner {
+    margin: 40px 15px;
+    padding: 20px;
+    text-align: center;
+  }
+  .planner > h1 {
+    font-size: 30px;
+    margin: 10px;
+  }
+  .footer1 {
+    flex-direction: column;
+    text-align: center;
+    gap: 25px;
+  }
+  .footer-link {
+    justify-content: center;
+    gap: 15px;
+  }
+}
+/*21. SMALL MOBILE 320px - 480px */
+@media screen and (max-width: 480px) {
+  .tapwrap {
+    padding: 12px 5px;
+    margin: 8px;
+    gap: 8px;
+  }
+  #trip {
+    font-size: 23px;
+  }
+  #trip1 {
+    font-size: 12px;
+  }
+  #trip5 {
+    font-size: 12px;
+    padding: 7px 9px;
+  }
+  div > h1 {
+    font-size: 34px;
+  }
+  p {
+    font-size: 14px;
+  }
+  .button > a {
+    font-size: 12px;
+    padding: 10px;
+  }
+  .wrap {
+    font-size: 12px;
+    gap: 10px;
+  }
+  #chap {
+    font-size: 27px;
+  }
+  .filter {
+    font-size: 10px;
+    padding: 7px 10px;
+  }
+  .destination-photo {
+    height: 180px;
+  }
+  .new > h3 {
+    font-size: 21px;
+  }
+  .stay1 {
+    min-height: 200px;
+  }
+  .from-first > h3 {
+    font-size: 25px;
+  }
+  .eyebows > h2 {
+    font-size: 27px;
+  }
+  .planner > h1 {
+    font-size: 25px;
+  }
+  .footer-link {
+    gap: 12px;
+  }
+}
+/*  22. EXTRA SMALL MOBILE 320px AND BELOW */
+@media screen and (max-width: 320px) {
+  div > h1 {
+    font-size: 29px;
+  }
+  #chap {
+    font-size: 24px;
+  }
+  #trip {
+    font-size: 21px;
+  }
+  #trip1 {
+    font-size: 11px;
+  }
+  .button {
+    flex-direction: column;
+  }
+  .button > a {
+    text-align: center;
+  }
+  .wrap {
+    grid-template-columns: 1fr;
+  }
+  .five {
+    padding: 10px;
+  }
+  .planner > h1 {
+    font-size: 22px;
+  }
+}
